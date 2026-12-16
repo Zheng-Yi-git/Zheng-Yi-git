@@ -89,18 +89,18 @@ No Activity Tracked This Week
 No AI Coding Activity Tracked This Week
 ```
 
-**I Mostly Code in Jupyter Notebook** 
+**I Mostly Code in Python** 
 
 ```text
-Jupyter Notebook         13 repos            █████████░░░░░░░░░░░░░░░░   37.14 % 
-Python                   12 repos            █████████░░░░░░░░░░░░░░░░   34.29 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
-Makefile                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+Python                   12 repos            █████████░░░░░░░░░░░░░░░░   35.29 % 
+Jupyter Notebook         12 repos            █████████░░░░░░░░░░░░░░░░   35.29 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+Makefile                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
 ```
 
 
 
 
- Last Updated on 15/12/2026 14:18:27 UTC
+ Last Updated on 16/12/2026 08:47:12 UTC
 <!--END_SECTION:waka-->
