@@ -36,7 +36,7 @@ Feel free to reach me here: [![Gmail Badge](https://img.shields.io/badge/-zhengy
 
 > 📦 360.8 kB Used in GitHub's Storage 
  > 
-> 🏆 3 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -89,18 +89,18 @@ No Activity Tracked This Week
 No AI Coding Activity Tracked This Week
 ```
 
-**I Mostly Code in Python** 
+**I Mostly Code in Jupyter Notebook** 
 
 ```text
-Python                   12 repos            █████████░░░░░░░░░░░░░░░░   35.29 % 
-Jupyter Notebook         12 repos            █████████░░░░░░░░░░░░░░░░   35.29 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-Makefile                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+Jupyter Notebook         12 repos            █████████░░░░░░░░░░░░░░░░   36.36 % 
+Python                   11 repos            ████████░░░░░░░░░░░░░░░░░   33.33 % 
+TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Makefile                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
 
 
 
- Last Updated on 31/12/2026 23:51:07 UTC
+ Last Updated on 01/01/2027 23:58:23 UTC
 <!--END_SECTION:waka-->
